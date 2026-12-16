@@ -64,7 +64,7 @@ pipeline {
                 }
             }
         }
-
+    }
         // Once the steps are completed we can tell Jenkins what build artifacts to save. On successfully completing
         // the job we want to save the newly created Jar file. Whether or not the job succeeded we always want to save
         // the test report
@@ -76,7 +76,4 @@ pipeline {
                 archiveArtifacts artifacts: 'job-site/targer/reports/**', fingerprint: true
             }
         }
-
-    }
-
 }
