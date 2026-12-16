@@ -73,7 +73,7 @@ pipeline {
                 archiveArtifacts artifacts: 'job-site/target/cicd*.jar', fingerprint: true
             }
             always{
-                archiveArtifacts artifacts: 'job-site/targer/reports/**', fingerprint: true
+                archiveArtifacts artifacts: 'job-site/target/reports/**', fingerprint: true
             }
         }
 }
