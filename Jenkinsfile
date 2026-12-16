@@ -48,7 +48,7 @@ pipeline {
             // here we specify that we always want to generate a surefire test report, whether or not any tests failed
             post{
                 always{
-                    dir(job-site){
+                    dir('job-site'){
                         sh 'mvn surefire-report:report-only'
                     }
                 }
